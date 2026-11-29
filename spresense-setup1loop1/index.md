@@ -58,7 +58,7 @@ void loopN(void) {
 }
 ```
 <u>**導入方法**
-[github tinyCore](https://github.com/chrmlinux/tinyCore)
+<a href="https://github.com/chrmlinux/tinyCore">github tinyCore</a>
 もしくは ライブラリーマネージャーから 'tinyCore' で検索</u>
 # 動作例
 ![キャプションを入力できます](images/img03.png)![キャプションを入力できます](images/img04.png)

@@ -16,7 +16,7 @@ image: https://chrmlinux.github.io/linaLog/spresense-audiodsp-jissen/images/img0
 リナちゃん　X@chrmlinux03　です
 
 <u>このページは SPRESENSE2023コンテストで作った部品を紹介するものです
-最初に [開発まとめ](../spresense-2023-matome/) をお読みいただければ幸いです</u>
+最初に <a href="../spresense-2023-matome/">開発まとめ</a> をお読みいただければ幸いです</u>
 # このモジュールで実現したかった事
 ### - 誰も成しえてない8Track の音声をSPRESENSEで鳴らしたかった
 ### - Player0 と Player1 が Stero + Streo なんで 合計 4Track しか同時再生出来ないし💦 それの倍くらいの 8Track を再生したかった
@@ -839,6 +839,6 @@ Audacity に読み込ませる
 ご清聴ありがとうございました
 
 <u>このページは SPRESENSE2023コンテストで作った部品を紹介するものです
-最初に [開発まとめ](../spresense-2023-matome/) をお読みいただければ幸いです</u>
+最初に <a href="../spresense-2023-matome/">開発まとめ</a> をお読みいただければ幸いです</u>
 
 <div class="like-wrap"><div data-lyket-type="like" data-lyket-template="twitter" data-lyket-namespace="linalog" data-lyket-color-icon="#b5e853" data-lyket-color-primary="#b5e853" data-lyket-color-text="#eaeaea" data-lyket-color-secondary="#2b2b2b" data-lyket-id="spresense-audiodsp-jissen"></div></div>
