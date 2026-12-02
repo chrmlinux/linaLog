@@ -12,6 +12,7 @@ Project write-ups, in Markdown.
 
 X: [@chrmlinux03](https://x.com/chrmlinux03)
 
+- 2026-12-02 13:38 ― <img src="linax-kb2/images/img01.png" width="78"> [LinaX(kb2) ― CardKB2（ESP32-C61）への Linux 6.18.35 移植](linax-kb2/index.md)
 - 2026-11-28 09:29 ― <img src="xiao-rtc-timestamp/images/img01.png" width="78"> [RP2040 の RTC を ino のタイムスタンプで合わせた件](xiao-rtc-timestamp/index.md)
 - 2026-11-27 21:10 ― <img src="assets/rina-chan.png" width="78"> [linaLog に検索とタグを付けた件](linalog-search-tags/index.md)
 - 2026-11-27 15:31 ― <img src="assets/rina-chan.png" width="78"> [linaLog にアクセスカウンターと「いいね」を付けた件](linalog-counter-like/index.md)

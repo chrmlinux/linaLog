@@ -6,6 +6,12 @@
 <description>製作記事 / Project write-ups</description>
 <atom:link href="https://chrmlinux.github.io/linaLog/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>LinaX(kb2) ― CardKB2（ESP32-C61）への Linux 6.18.35 移植</title>
+<link>https://chrmlinux.github.io/linaLog/linax-kb2/</link>
+<guid>https://chrmlinux.github.io/linaLog/linax-kb2/</guid>
+<pubDate>Wed, 02 Dec 2026 13:38:00 +0900</pubDate>
+</item>
+<item>
 <title>RP2040 の RTC を ino のタイムスタンプで合わせた件</title>
 <link>https://chrmlinux.github.io/linaLog/xiao-rtc-timestamp/</link>
 <guid>https://chrmlinux.github.io/linaLog/xiao-rtc-timestamp/</guid>
