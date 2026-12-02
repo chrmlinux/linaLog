@@ -171,4 +171,10 @@ reboot を実行すると SoC がリセットされ、再び起動します。
 - カーネルログの各行頭に「pqr」という 3 文字が混入します。QEMU でも実機でも出るためコンソール出力側の事象ですが、発生源は未特定です。動作への実害はありません
 - 最新の納品イメージは v131 です（ロゴと「type 'help'」表示、Enter の二重プロンプト修正、reboot 修正、シムのデバッグオプション化を含む）
 
+## ソースとリンク
+
+- ソースコード（ブートシム、極小シェル、QEMU の C61 実装、カーネルの config と DTS）：[github.com/chrmlinux/linaX_kb2](https://github.com/chrmlinux/linaX_kb2)
+- カーネルツリー一式（linax_kb2_code_v113d.zip）の案内も上記リポジトリの README にあります
+- Hackaday.io のプロジェクトページ：[LinaX(kb2): Linux 6.18.35 on a CardKB2 (ESP32-C61)](https://hackaday.io/project/207514-linaxkb2-linux-61835-on-a-cardkb2-esp32-c61)
+
 <div class="like-wrap"><div data-lyket-type="like" data-lyket-template="twitter" data-lyket-namespace="linalog" data-lyket-color-icon="#b5e853" data-lyket-color-primary="#b5e853" data-lyket-color-text="#eaeaea" data-lyket-color-secondary="#2b2b2b" data-lyket-id="linax-kb2"></div></div>
