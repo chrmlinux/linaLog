@@ -1,5 +1,5 @@
 ---
-image: https://cdn.hackaday.io/images/9391611797049836106.png
+image: https://chrmlinux.github.io/linaLog/rpinow/images/ESP32.png
 ---
 
 # ESPNOW? そこRPINOWでしょ
@@ -7,7 +7,7 @@ image: https://cdn.hackaday.io/images/9391611797049836106.png
 2026年12月12日 14:07
 <p class="article-tags">タグ: <a href="..?tag=ESPNOW">ESPNOW</a> <a href="..?tag=ESP32">ESP32</a> <a href="..?tag=RaspberryPi">RaspberryPi</a> <a href="..?tag=RPINOW">RPINOW</a></p>
 
-<p><img src="https://cdn.hackaday.io/images/9391611797049836106.png" alt="RPINOW: Raspberry Pi Zero W と ESP32 ノード"></p>
+<p><img src="images/ESP32.png" alt="RPINOW: Raspberry Pi Zero W と ESP32 ノード"></p>
 
 ESP-NOW は Espressif のチップ同士のもの、という思い込みがありました。しかし ESP-NOW の実体は 802.11 のベンダー固有アクションフレーム（カテゴリ 127、OUI 18:FE:34）です。形式を合わせれば、アクションフレームを送れる無線機なら相手を選ばないはずです。
 
