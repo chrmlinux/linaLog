@@ -37,9 +37,9 @@ ESP-NOW は Espressif のチップ同士のもの、という思い込みがあ�
 
 ## 公開しました
 
-- GitHub: https://github.com/chrmlinux/RPINOW
+- [GitHub: chrmlinux/RPINOW](https://github.com/chrmlinux/RPINOW)
 - Arduino Library Manager: RPINOW
-- Hackaday: https://hackaday.io/project/207713-rpinow-esp-now-on-a-raspberry-pi-zero-ws-onboard
+- [Hackaday: RPINOW](https://hackaday.io/project/207713-rpinow-esp-now-on-a-raspberry-pi-zero-ws-onboard)
 
 公開するにあたり、使われる皆様に大変申し訳ないのですが、"人柱"となり RPINOW を検証頂きたいです。Pi 3／4／5 は実機未確認です。
 
