@@ -12,7 +12,6 @@ Project write-ups, in Markdown.
 
 X: [@chrmlinux03](https://x.com/chrmlinux03)
 
-- 2026-12-13 07:55 ― <img src="cydMirror/images/cover.jpg" width="78"> [iPhoneの画面をCYDに出す自己犠牲VNC](cydMirror/index.md)
 - 2026-12-12 14:07 ― <img src="rpinow/images/ESP32.png" width="78"> [ESPNOW? そこRPINOWでしょ](rpinow/index.md)
 - 2026-12-02 13:38 ― <img src="linax-kb2/images/img01.png" width="78"> [LinaX(kb2) ― CardKB2（ESP32-C61）への Linux 6.18.35 移植](linax-kb2/index.md)
 - 2026-11-28 09:29 ― <img src="xiao-rtc-timestamp/images/img01.png" width="78"> [RP2040 の RTC を ino のタイムスタンプで合わせた件](xiao-rtc-timestamp/index.md)
