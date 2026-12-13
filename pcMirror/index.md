@@ -83,4 +83,7 @@ if __name__ == "__main__":
     HTTPServer(("0.0.0.0", 8080), handler).serve_forever()
 ```
 
+
+自己犠牲VNC三部作：[cydMirror](../cydMirror/) → [tab5Mirror](../tab5Mirror/) → [pcMirror](../pcMirror/)
+
 <div class="lyket" data-lyket-type="like" data-lyket-id="pcMirror" data-lyket-namespace="linalog" data-lyket-color-primary="#b5e853" data-lyket-color-secondary="#eaeaea" data-lyket-color-text="#2b2b2b" data-lyket-template="twitter"></div>
