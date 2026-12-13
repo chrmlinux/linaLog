@@ -12,6 +12,7 @@ Project write-ups, in Markdown.
 
 X: [@chrmlinux03](https://x.com/chrmlinux03)
 
+- 2026-12-13 17:27 ― <img src="pcMirror/images/img0.jpg" width="78"> [pcMirror ― あーやっぱりPCにも出るんぢゃん](pcMirror/index.md)
 - 2026-12-13 16:39 ― <img src="tab5Mirror/images/img0.jpg" width="78"> [tab5Mirror ― iPhone12miniより大きいぢゃん💦](tab5Mirror/index.md)
 - 2026-12-13 07:55 ― <img src="cydMirror/images/img01.jpg" width="78"> [iPhoneの画面をCYDに出す自己犠牲VNC](cydMirror/index.md)
 - 2026-12-12 14:07 ― <img src="rpinow/images/ESP32.png" width="78"> [ESPNOW? そこRPINOWでしょ](rpinow/index.md)
