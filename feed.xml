@@ -6,6 +6,12 @@
 <description>製作記事 / Project write-ups</description>
 <atom:link href="https://chrmlinux.github.io/linaLog/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>tab5Mirror ― iPhone12miniより大きいぢゃん💦</title>
+<link>https://chrmlinux.github.io/linaLog/tab5Mirror/</link>
+<guid>https://chrmlinux.github.io/linaLog/tab5Mirror/</guid>
+<pubDate>Sun, 13 Dec 2026 16:39:00 +0900</pubDate>
+</item>
+<item>
 <title>iPhoneの画面をCYDに出す自己犠牲VNC</title>
 <link>https://chrmlinux.github.io/linaLog/cydMirror/</link>
 <guid>https://chrmlinux.github.io/linaLog/cydMirror/</guid>
