@@ -105,5 +105,3 @@ SITやSATだけが残ります。
 審判は、心配です。
 
 <div class="lyket" data-lyket-type="like" data-lyket-id="shinpanNoHi" data-lyket-namespace="linalog" data-lyket-color-primary="#b5e853" data-lyket-color-secondary="#eaeaea" data-lyket-color-text="#2b2b2b" data-lyket-template="twitter"></div>
-
-※一部、AI坊がお手伝いしました。
