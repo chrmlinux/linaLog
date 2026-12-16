@@ -13,7 +13,9 @@ X で "Muse" というのが流行っているので
 あ、リナちゃん？非AI課金勢
 
 ![img0](img0.jpg)
+
 図：ChatGPT・Gemini・Claudeが話し合う様子。
+
 
 ## 1. 前提
 ChatGPT・Gemini・Claudeは直接つながっていません。リナちゃんのブラウザで各AIの画面を開き、回答を順に運んで話し合わせます。APIは使わず、追加料金はかかりません。運んで整理する分のMuse使用量は減ります。
@@ -27,7 +29,9 @@ ChatGPT・Gemini・Claudeは直接つながっていません。リナちゃん�
 ### テーマ：＋タイムマシン（未来向き）は作れるか（2026-12-16、1周）
 
 ![img1](img1.jpg)
+
 図：飛行機に乗せた時計と地上の時計の比較。Credit: NASA/JPL-Caltech。出典：NASA https://spaceplace.nasa.gov/time-travel/en/
+
 
 **1. ChatGPT**
 > 未来へ向かうタイムマシンは、理論上作れる可能性がある。アインシュタインの相対性理論によると、光速に近い速さで移動すると時間の進みが遅くなるため、地球に戻ったとき周囲より未来に到達できる。ただし、必要な技術やエネルギーの問題があり、実用化はされていない。
@@ -52,7 +56,9 @@ ChatGPT・Gemini・Claudeは直接つながっていません。リナちゃん�
 ### テーマ：机上でSpresense GNSSを使えば立証できるか（2026-12-16）
 
 ![img2](img2.jpg)
+
 図：地球を回るGPS衛星。Credit: GPS.gov。出典：NASA https://spaceplace.nasa.gov/time-travel/en/
+
 
 **1周目**
 1. ChatGPT：単体では立証困難です。SpresenseのCXD5602はGNSS測位に対応しますが、受信時刻だけでは時間の遅れを直接測定できません。衛星時計の相対論的補正を解析すれば、時間遅延の間接的検証は可能です。ただし独立した高精度時計との比較が必要です。出典：Sony Spresense仕様 https://developer.spresense.sony-semicon.com/ja/specifications
@@ -79,7 +85,9 @@ ChatGPT・Gemini・Claudeは直接つながっていません。リナちゃん�
 3. Claude：できる（条件付き）。ただし『未補正の保証がない』というGeminiの指摘は正しいです。af0/af1/e/sqrt_aから自前で計算した値とsvclockoffsetを突き合わせ、含有の有無を実測で確認する必要があります。その上でΔtrを切り替えて残差を比較します。これは自己整合性の確認で、独立検証は外部時計が必要です。
 
 ![img3](img3.jpg)
+
 図：セシウム時計と水晶発振器のAllan偏差。出典：Ashby, “Relativity in the Global Positioning System” https://link.springer.com/article/10.12942%2Flrr-2003-1
+
 
 **まとめ（4周で一致）**
 - (1)ephemerisからΔtrを計算して表示：Spresense単体・机上で確実にできる。ただし式の計算で、立証ではない。
