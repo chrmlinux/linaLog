@@ -7,10 +7,8 @@ image: [https://chrmlinux.github.io/linaLog/aiChat/img0.jpg](https://chrmlinux.g
 2026年12月16日 12:57
 <p class="article-tags">タグ: <a href="..?tag=AI">AI</a> <a href="..?tag=Spresense">Spresense</a> <a href="..?tag=GNSS">GNSS</a></p>
 
-X で "Muse" というのが流行っているので<br>
-使ってみた、そうねぇ....<br>
-使い方間違いなければ<br>
-大丈夫かも　🚬<br>
+X で "Muse" というのが流行っているので 使ってみた、そうねぇ....<br>
+使い方間違いなければ 大丈夫かも　🚬<br>
 あ、リナちゃん？非AI課金勢
 
 ![img0](img0.jpg)
