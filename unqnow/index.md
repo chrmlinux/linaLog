@@ -24,4 +24,4 @@ GitHub: https://github.com/chrmlinux/UNQNOW
 
 姉妹プロジェクト RPINOW: https://github.com/chrmlinux/RPINOW
 
-動画: https://drive.google.com/file/d/1ZOHAnR7rT-uHiBNWiMekzWc409K5ALlj/view
+動画: https://x.com/chrmlinux03/status/2133415197738144150
