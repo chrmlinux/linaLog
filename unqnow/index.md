@@ -25,3 +25,5 @@ GitHub: https://github.com/chrmlinux/UNQNOW
 姉妹プロジェクト RPINOW: https://github.com/chrmlinux/RPINOW
 
 動画: https://x.com/chrmlinux03/status/2133415197738144150
+
+<div class="like-wrap"><div data-lyket-type="like" data-lyket-template="twitter" data-lyket-namespace="linalog" data-lyket-color-icon="#b5e853" data-lyket-color-primary="#b5e853" data-lyket-color-text="#eaeaea" data-lyket-color-secondary="#2b2b2b" data-lyket-id="unqnow"></div></div>
