@@ -14,7 +14,7 @@ image: https://chrmlinux.github.io/linaLog/unqnow/img0.jpg
 
 また捻り出しました、RPINOW（Raspberry Pi Zero W 内蔵 Wi-Fi だけで ESP-NOW）の次の形です。今度は Arduino UNO Q です。UNO Q の内蔵 Wi-Fi だけで ESP-NOW 双方向、AP ではない、ドングルなし、ESP32 ブリッジなし、しかも SSH で入ったまま送れます。UNQNOW と名付けました。
 
-Raspberry Pi、UNO Q、ESP32。この3台がESP-NOWで相互に行き来できます。こ・・・これはエバンゲリオンのマギ！
+Raspberry Pi、UNO Q、ESP32。この3台がESP-NOWで相互に行き来できます。こ・・・これはエヴァンゲリオンのマギ！
 
 送信は cfg80211、受信は mac80211 の分類ゲートで止まっていました。ホスト側カーネルの分類判定2箇所を開けるgateで双方向が成立しました。無線ファームウェアは純正のままです。
 
