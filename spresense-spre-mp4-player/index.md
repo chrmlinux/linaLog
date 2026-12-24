@@ -1,10 +1,10 @@
+[English](https://github.com/chrmlinux/MP4DEC/blob/main/README.en.md)
+
 ![ありがとう Spresense ](https://raw.githubusercontent.com/chrmlinux/MP4DEC/main/img/videoThumb.svg)
 
 # spreMp4Player
 
 [https://github.com/chrmlinux/MP4DEC](https://github.com/chrmlinux/MP4DEC)
-
-[English](https://github.com/chrmlinux/MP4DEC/blob/main/README.en.md)
 
 ## 最後の最後のご奉公
 
