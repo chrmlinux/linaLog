@@ -205,7 +205,7 @@ SPI-Flashが無ければmicroSDを探す
 
 # 動画
 
-<a href="https://vimeo.com/1256965043" target="_blank" rel="noopener noreferrer"><img src="img/videoThumb.svg" alt="ありがとう Spresense"></a>
+<a href="https://vimeo.com/1256965043" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/chrmlinux/MP4DEC/main/img/videoThumb.svg" alt="ありがとう Spresense"></a>
 
 w=160
 
