@@ -12,7 +12,7 @@ Project write-ups, in Markdown.
 
 X: [@chrmlinux03](https://x.com/chrmlinux03)
 
-- 2026-12-24 11:00 ― <img src="assets/rina-chan.png" width="78"> [spreMp4Player](spresense-spre-mp4-player/index.md)
+- 2026-12-24 11:00 ― <img src="spresense-spre-mp4-player/img0.svg" width="78"> [spreMp4Player](spresense-spre-mp4-player/index.md)
 - 2026-12-15 21:02 ― <img src="linaFlow/images/img0.jpg" width="78"> [linaFlow™ ― 🛀は流れません溜めるもの](linaFlow/index.md)
 - 2026-12-15 13:52 ― <img src="shinpanNoHi/images/cover.webp" width="78"> [リナちゃんが考える審判の日](shinpanNoHi/index.md)
 - 2026-12-13 17:27 ― <img src="pcMirror/images/img0.jpg" width="78"> [pcMirror ― あーやっぱりPCにも出るんぢゃん](pcMirror/index.md)
